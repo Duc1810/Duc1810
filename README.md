@@ -1,6 +1,6 @@
 ## Hi, I'm **Nguyen Ba Minh Duc**
 
-🎓 Senior Backend Engineer  
+🎓 Junior Backend Engineer  
 📍 Based in Ho Chi Minh City, Vietnam
 
 Welcome to my GitHub! I'm a backend-focused software engineer with strong expertise in **microservices**, **distributed systems**, and **AI-enhanced platforms**. I enjoy building scalable architectures, high-performance APIs, and modern full-stack applications.
